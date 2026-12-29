@@ -1,0 +1,5 @@
+data/raw/*
+data/cleaned_transactions.csv
+data/processed/*.csv
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
